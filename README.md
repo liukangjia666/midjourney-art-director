@@ -11,13 +11,14 @@
 ```text
 midjourney-art-director/
 ├── SKILL.md                                  # 主控手册：画师九步工作流、黄金语法骨架、去 AI 味六大铁律与双模式路由
-└── references/
-    ├── 01-style-encyclopedia.md              # 顶级风格百科：8 大视觉体系、30+ 细分风格、热门影视/动画导演视觉语法速查表
-    ├── 02-mj-engine-and-parameters.md        # 引擎与参数手册：V9/V8.2/V7/Niji 8/Niji 7 选型、全参数精调、:: 权重与 Edit Model 工作流
-    ├── 03-composition-and-photography.md     # 构图与电影摄影：10 种大师构图、24–200mm 焦段、经典胶片、8 种布光、高级色盘与媒介隔离
-    ├── 04-subject-playbooks.md               # 分品类实战手册：单人高级感构图、角色设定、三联连续性设定卡、场景四段法、道具单体、氛围图、高定写真
-    ├── 05-master-qa-and-repair.md            # 画师级质检与返修：13 类翻车诊断与手术级修法、正反例逐词拆解、15 项自检清单与 A/B 迭代 SOP
-    └── 06-sref-enum-library.md               # SREF/Profile 分类枚举库：100 条唯一风格枚举（含 9 套 MJ V9 实测卡、52 组画师亲审严选 SREF、29 条经典码与 6 套多码混调配方）
+├── references/
+│   ├── 01-style-encyclopedia.md              # 顶级风格百科：8 大视觉体系、30+ 细分风格、热门影视/动画导演视觉语法速查表
+│   ├── 02-mj-engine-and-parameters.md        # 引擎与参数手册：V9/V8.2/V7/Niji 8/Niji 7 选型、全参数精调、:: 权重与 Edit Model 工作流
+│   ├── 03-composition-and-photography.md     # 构图与电影摄影：10 种大师构图、24–200mm 焦段、经典胶片、8 种布光、高级色盘与媒介隔离
+│   ├── 04-subject-playbooks.md               # 分品类实战手册：单人高级感构图、角色设定、三联连续性设定卡、场景四段法、道具单体、氛围图、高定写真
+│   ├── 05-master-qa-and-repair.md            # 画师级质检与返修：13 类翻车诊断与手术级修法、正反例逐词拆解、15 项自检清单与 A/B 迭代 SOP
+│   └── 06-sref-enum-library.md               # SREF/Profile 分类枚举库：100 条唯一风格枚举（含 9 套 MJ V9 实测卡、52 组画师亲审严选 SREF、29 条经典码与 6 套多码混调配方）
+└── Discover_Portable/                        # 离线 MJ SREF 风格参考图库（457 组完整拼图与单图，双击 index.html 离线检索，按 #组号 对应枚举库）
 ```
 
 ## 覆盖风格与能力亮点
