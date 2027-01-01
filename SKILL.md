@@ -88,7 +88,7 @@ Midjourney 对**句首权重最敏感**，且 V8.2 / V9 / Niji 8 均高度偏好
 | 设计高级构图、摄影机位、焦段、胶片、布光与色彩 | [references/03-composition-and-photography.md](references/03-composition-and-photography.md) | 构图法则、单人高级空间布局、24–200mm 镜头物理特性、胶片影调、专业布光、高级色盘与媒介隔离规则 |
 | 写特定品类（角色、单人高级构图、场景、道具、氛围图、高级写真） | [references/04-subject-playbooks.md](references/04-subject-playbooks.md) | 6 大品类画师思维公式、结构拆解、高频雷区与可直接复制的生产级英文 Prompt |
 | 诊断出图翻车、去塑料/油腻味、结构返修、交付前质检 | [references/05-master-qa-and-repair.md](references/05-master-qa-and-repair.md) | 12 类翻车症状手术级修法、5 组廉价 vs 高级对比拆解、15 项出图前硬核自检、A/B 迭代 SOP |
-| 使用/挑选 `--sref` 风格码、多码混调、或调用用户 `--profile` 审美档案 | [references/06-sref-enum-library.md](references/06-sref-enum-library.md) | 8 大分类核验 SREF 枚举总表、用户自有码扩展槽位、6 套多码混调预设配方与带码正文让路规则 |
+| 使用/挑选 `--sref` 风格码、多码混调、或调用用户 `--profile` 审美档案 | [references/06-sref-enum-library.md](references/06-sref-enum-library.md) | 100 条生产级唯一风格枚举（含 9 套 MJ V9 实测卡、52 组画师亲审严选 SREF、29 条经典核验码、6 套多码混调与正文让路规则） |
 
 ---
 
